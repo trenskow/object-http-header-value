@@ -33,6 +33,6 @@
 	"dependencies": {
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/merge": "^0.1.73",
-		"keyd": "^2.1.89"
+		"keyd": "^2.1.90"
 	}
 }
